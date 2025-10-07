@@ -1,15 +1,93 @@
+# === Android Studio / IntelliJ ===
+.idea/
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+*.ipr
+*.iws
+
+# === Gradle ===
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/**/build.gradle*
+!**/src/**/build.gradle.kts
+
+# === Local configurations ===
 local.properties
+gradle-app.setting
+.DS_Store
+
+# === Log & Temp Files ===
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.orig
+
+# === Android Generated ===
+captures/
+outputs/
+generated/
+intermediates/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# === Keystore (important!) ===
+*.jks
+*.keystore
+*.pem
+*.p12
+*.key
+
+# === CMake / Native Builds ===
+cmake-build-*/
+obj/
+*.o
+*.so
+*.a
+*.lib
+*.dll
+*.exe
+*.out
+
+# === NDK / External Libraries ===
+.externalNativeBuild/
+.ndk/
+*.nativeSymbols
+jniLibs/**/*.so
+
+# === OpenCV SDK / Third-party native modules ===
+opencv/.cxx/
+opencv/build/
+opencv/.externalNativeBuild/
+opencv/.gradle/
+opencv/bin/
+opencv/lib/
+opencv/obj/
+opencv/.idea/
+opencv/*.iml
+
+# === Cache / IDE Indexes ===
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# === Misc ===
+*.hprof
+*.orig
+*.rej
+
+# === Android Studio Profiling ===
+*.hprof
+*.trace
+*.hprof-heapdump
